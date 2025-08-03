@@ -1,0 +1,7 @@
+os
+llm-detect-ai-generated-text/
+venv/
+pycache/
+uploads/
+.env
+testFile.txttest_file1.txt
